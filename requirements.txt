@@ -1,0 +1,12 @@
+pydicom
+opencv-python-headless
+torch
+torchvision
+transformers
+pandas
+numpy
+scikit-learn
+pyarrow
+tqdm
+openai
+anthropic
